@@ -1,1 +1,7 @@
-spring.application.name=ninehundred-app
+server:
+  port: 8080
+  servlet:
+    context-path: /
+spring:
+  application:
+    name: ninehundred-app
